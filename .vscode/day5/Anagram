@@ -1,0 +1,7 @@
+ public class Anagram{
+    public static boolean solution(String s1, String s2){
+arr[s1.charAt(i) - 'a']++;
+
+    }
+    for
+ }      

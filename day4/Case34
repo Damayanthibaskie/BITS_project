@@ -1,0 +1,12 @@
+public class Case34{
+    public static void main(String[] args){
+        String s1  = new string(original: "you cannot change me ");
+        String s2 = new string(original: " you cannot change me");
+        System.out.println(s1 == s2); //false
+        String s3 = " you cannot change me";
+       // System.out.println(s1 == s3); 
+        String s4 = "you cannot change me";
+        //System.out.println(s3 == s4)
+        String s5 =  ""
+    }
+}
