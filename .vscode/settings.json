@@ -4,7 +4,8 @@
         "day4",
         ".vscode/day5",
         ".vscode/day 6",
-        ".vscode/Day 7"
+        ".vscode/Day 7",
+        ".vscode/Day 8"
     ],
     "java.project.outputPath": "bin",
     "java.project.referencedLibraries": [
